@@ -1,0 +1,10 @@
+[package]
+name = "xdp-blaster"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+agave-xdp = "3.1.5"
+caps = "0.5.6"
+claps = "0.2.0"
+crc32fast = "1.5.0"
